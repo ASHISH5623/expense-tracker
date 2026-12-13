@@ -1,0 +1,134 @@
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    padding: 30px;
+}
+
+/* Main Container */
+.container {
+    max-width: 600px;
+    margin: auto;
+}
+
+/* Main Heading */
+.container > h1 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.container > p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* Balance Card */
+.balance-card {
+    background: #4f46e5;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.balance-card h1 {
+    margin-top: 10px;
+    font-size: 32px;
+}
+
+/* Income and Expense */
+.summary {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.income-card,
+.expense-card {
+    background: white;
+    flex: 1;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.income-card h2 {
+    color: green;
+    margin-top: 10px;
+}
+
+.expense-card h2 {
+    color: red;
+    margin-top: 10px;
+}
+
+/* Form Section */
+.form-section,
+.history-section {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.form-section h2,
+.history-section h2 {
+    margin-bottom: 15px;
+}
+
+/* Form Inputs */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Button */
+button {
+    background: #4f46e5;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #3730a3;
+}
+
+/* Transaction History */
+#transaction-list {
+    list-style: none;
+}
+
+#transaction-list li {
+    background: #f4f6f9;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+}
